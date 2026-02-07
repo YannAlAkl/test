@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">test</string>
+    <string name="saisir_un_texte">Saisir un texte</string>
+    <string name="continuer">continuer</string>
+    <string name="examenandroid">examenAndroid</string>
+    <string name="textDecompose">textDecomposé\n</string>
+    <string name="nbVoyelle">Voyelles</string>
+    <string name="nbConsonne">Consonnes\n</string>
+</resources>
